@@ -1,4 +1,4 @@
-# Spotify-Image-AI
+# Spotify-Cover-Studio
 
 
 Server-side built with Express.js 
